@@ -641,10 +641,10 @@
   resolved "https://registry.yarnpkg.com/@tootallnate/once/-/once-2.0.0.tgz#f544a148d3ab35801c1f633a7441fd87c2e484bf"
   integrity sha512-XCuKFP5PS55gnMVu3dty8KPatLqUoy/ZYzDzAGCQ8JNFCkLXzmI7vNHCR+XpbZaMWQK/vQubr7PkYq8g470J/A==
 
-"@tryghost/bunyan-rotating-filestream@^0.0.24":
-  version "0.0.24"
-  resolved "https://registry.yarnpkg.com/@tryghost/bunyan-rotating-filestream/-/bunyan-rotating-filestream-0.0.24.tgz#cb2ae80d0548a4d400959abfa5e2a5db867dfa36"
-  integrity sha512-IOXv5JJTDmUm8No4iKuHqFYfaa0EoTDn2VTRt92HUA9x9LnmqSjWlmEEVCGQRE6JXu6e+suFwVdpLtzd3m2x5A==
+"@tryghost/bunyan-rotating-filestream@^0.0.29":
+  version "0.0.29"
+  resolved "https://registry.yarnpkg.com/@tryghost/bunyan-rotating-filestream/-/bunyan-rotating-filestream-0.0.29.tgz#ec676f3ad7d178fa345470020bf3b763a94f1a5b"
+  integrity sha512-6Nl2soTBK2P8V1iASgFSbWXnh74ShtHCR7UGyL5iveH4uIu7gOxrCBtmr26g90wL1phUly5r4cChwXu+Cb7F4A==
   dependencies:
     long-timeout "^0.1.1"
 
